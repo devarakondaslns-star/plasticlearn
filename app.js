@@ -364,15 +364,6 @@ function renderHome(container) {
         </div>
       </div>
 
-      <!-- VIDEO SECTION -->
-      <div class="rich-section" style="text-align: center;">
-        <h2>Featured Video Lesson</h2>
-        <p style="color: var(--text-muted); font-size: 1.1rem; margin-bottom: 24px;">Learn the fundamentals of plastic and its impact on our world.</p>
-        <div class="video-container">
-          <iframe src="https://www.youtube.com/embed/V81gqR6q9pI" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope;" allowfullscreen></iframe>
-        </div>
-      </div>
-      
     </div>
   `;
   container.innerHTML = html;
