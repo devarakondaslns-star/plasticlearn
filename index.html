@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PlastiLearn - Modern Sustainability Learning</title>
+  <meta name="description" content="PlastiLearn: An interactive learning platform for plastic recycling, DIY machines, and sustainability education.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=4">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="theme-light">
+  <div id="app" class="app-container">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="logo">
+          <i data-lucide="leaf" class="logo-icon"></i>
+          <span>PlastiLearn</span>
+        </div>
+        <button id="mobile-menu-close" class="mobile-only icon-btn" aria-label="Close Menu">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+
+      <nav class="sidebar-nav" id="sidebar-nav">
+        <!-- Categories injected here -->
+      </nav>
+
+      <div class="sidebar-footer">
+        <nav class="sidebar-links" id="sidebar-links">
+          <!-- Links injected here -->
+        </nav>
+        
+        <div class="theme-toggle-container">
+          <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Dark Mode">
+            <i data-lucide="moon" class="dark-icon"></i>
+            <i data-lucide="sun" class="light-icon"></i>
+            <span class="theme-text">Dark Mode</span>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Overlay for mobile sidebar -->
+    <div id="sidebar-overlay" class="sidebar-overlay"></div>
+
+    <!-- Main Content Area -->
+    <div class="main-wrapper">
+      
+      <!-- Top Navbar -->
+      <header class="topbar sticky-navbar">
+        <div class="topbar-left">
+          <button id="mobile-menu-open" class="mobile-only icon-btn" aria-label="Open Menu">
+            <i data-lucide="menu"></i>
+          </button>
+          
+          <div class="search-bar">
+            <i data-lucide="search"></i>
+            <input type="text" id="smart-search" placeholder="Search courses, guides, articles...">
+            <div id="search-results" class="search-dropdown hidden"></div>
+          </div>
+        </div>
+        
+
+
+        <div class="topbar-right">
+          <button class="icon-btn dashboard-btn" aria-label="Dashboard" title="User Dashboard" onclick="app.renderDashboard()">
+            <i data-lucide="user"></i>
+          </button>
+          <div class="gamification-summary badge-pill" id="header-points">
+            <i data-lucide="star" class="star-icon"></i>
+            <span id="user-points">0 pts</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Dynamic View Container -->
+      <main id="content" class="content-area">
+        <!-- Views injected via JS -->
+      </main>
+
+    </div>
+  </div>
+
+  <script src="data.js?v=22"></script>
+  <script src="app.js?v=22"></script>
+</body>
+</html>
